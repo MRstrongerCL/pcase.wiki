@@ -2,7 +2,7 @@ Welcome to the pcase wiki!
 # Sample
 from pcase.caseCreate import CaseCreate
 
-# 定义不同因素的多个选项
+\# 定义不同因素的多个选项
 input1_list = ['标准-全局与计算', '标准-仅计算', "融合-全局与计算"]
 input1_list = [('标准-全局与计算', 0), ('标准-仅计算', 2), ("融合-全局与计算", 1)]
 input2_list = ['SDN-3.0-POC', 'SDN-2.0-POC', 'VLAN-POC', 'SDN-3.0-常规', 'VLAN-常规']
